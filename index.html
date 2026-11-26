@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202922">
+  <meta name="description" content="Lyucheng Li — small websites, spreadsheet cleanup, and basic SQL database support. Explore logistics, transport-data, and synthetic spreadsheet projects.">
+  <title>Lyucheng Li — Web & Data Projects</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./data.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Lyucheng Li, home"><span class="brand-mark" aria-hidden="true">L<span>.</span></span><span>LYUCHENG LI</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span class="menu-label">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#services">Services</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let’s talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">WEB DEVELOPMENT & DATA SUPPORT</p>
+        <h1 id="hero-title">Small websites.<br>Clearer data.<br><em>Useful outcomes.</em></h1>
+        <p class="hero-intro">I’m Lyucheng Li. I use AI-assisted tools to build simple websites, organize spreadsheets, and help with basic SQL tasks.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work</a><a class="text-link" href="mailto:licijing79@gmail.com">Discuss a project</a></div>
+        <div class="hero-footnote"><span>Clear scope</span><span>Traceable changes</span><span>Written communication</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a spreadsheet cleanup workflow">
+        <div class="visual-heading"><span class="tiny-label">A LITTLE ORDER, FROM A LITTLE CHAOS.</span><span class="visual-glyph" aria-hidden="true">✳</span></div>
+        <div class="file-stack" aria-hidden="true">
+          <div class="file file-back"><span class="file-icon">CSV</span><span>orders_part_1.csv</span><i></i><i></i><i></i></div>
+          <div class="file file-middle"><span class="file-icon">CSV</span><span>orders_part_2.csv</span><i></i><i></i><i></i></div>
+          <div class="file file-front"><span class="file-icon">CSV</span><span>orders_part_3.csv</span><div class="file-grid"><span>Order</span><span>Qty</span><span>Status</span><span>A1002</span><span class="highlight-cell">1 / 2?</span><span>Paid</span><span>A1007</span><span class="highlight-cell">—</span><span>Paid</span></div></div>
+        </div>
+        <div class="workflow-line"><span>Combine</span><span>Clarify</span><span>Check</span></div>
+        <div class="result-strip"><div><span class="tiny-label">ONE CLEAN WORKBOOK</span><strong>Every change has a story.</strong></div><span class="result-icon" aria-hidden="true">✓</span></div>
+        <p class="visual-caption">Illustration based on the synthetic order-review example below.</p>
+      </div>
+    </section>
+
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2 id="work-title">A few things I’ve worked on.</h2></div><p>Academic projects and a synthetic demonstration, with the role and context made clear.</p></div>
+
+        <article class="project project-logistics">
+          <div class="project-overview"><div class="project-topline"><span class="project-type">ACADEMIC TEAM PROJECT</span><span class="project-symbol" aria-hidden="true">↗</span></div><h3>A clearer view<br>of delivery work.</h3><p>A web-based logistics platform bringing tasks, routes, and delivery status into one place.</p><div class="tag-list" aria-label="Technologies"><span>Vue</span><span>Node.js</span><span>MySQL / SQLite</span><span>WebSocket</span></div><div class="project-proof"><strong>4-person team</strong><span>Led requirements planning, team coordination, and feature integration.</span></div></div>
+          <div class="project-detail"><div class="logistics-graphic" aria-label="Platform features: tasks, routes, and tracking"><div class="graphic-label">PROJECT FEATURES</div><div class="route-map" aria-hidden="true"><svg viewBox="0 0 440 180" fill="none"><path class="map-grid" d="M0 35H440M0 90H440M0 145H440M60 0V180M160 0V180M260 0V180M360 0V180"/><path class="map-route" d="M60 145V90H160V35H260V90H360V145"/><circle cx="60" cy="145" r="10"/><circle cx="160" cy="35" r="10"/><circle cx="260" cy="90" r="10"/><circle cx="360" cy="145" r="10"/></svg></div><div class="feature-chips"><span>Task assignment</span><span>Route planning</span><span>Trajectory playback</span><span>Status updates</span></div><p class="graphic-caption">Concept diagram of the project’s functions.</p></div><details><summary>Project context and contribution</summary><div class="details-content"><p>The student project used a web interface, backend services, and map-based features to support delivery operations. I led a four-person team, coordinated requirements and implementation, and worked on integrating the features.</p><p>The project received second prize in a university innovation and entrepreneurship competition.</p></div></details></div>
+        </article>
+
+        <article class="project project-research">
+          <div class="project-overview"><div class="project-topline"><span class="project-type">GRADUATION RESEARCH</span><span class="project-symbol" aria-hidden="true">⌁</span></div><h3>From travel records<br>to usable time series.</h3><p>Preparing station-level datasets and exploring short-term subway passenger-flow forecasting.</p><div class="tag-list"><span>Data cleaning</span><span>Time series</span><span>Forecasting experiments</span></div><div class="project-proof"><strong>1.3M+ source records</strong><span>Transportation records prepared for a consistent research workflow.</span></div></div>
+          <div class="project-detail"><div class="research-metrics"><div><strong>≈806K</strong><span>Prepared subway records</span></div><div><strong>169</strong><span>Stations covered</span></div><div><strong>15 min</strong><span>Aggregation interval</span></div></div><div class="research-flow"><span>Clean records</span><span>Aggregate by station</span><span>Prepare model inputs</span><span>Compare forecasts</span></div><details><summary>What this project involved</summary><div class="details-content"><p>My graduation research used Shenzhen public transportation records. The workflow covered cleaning and filtering records, aggregating subway entries by station and 15-minute interval, preparing model inputs, and comparing forecasting methods.</p><p>The figures describe the research dataset and processing scope.</p></div></details></div>
+        </article>
+
+        <article class="spreadsheet-project" aria-labelledby="demo-title">
+          <div class="demo-heading"><div><span class="project-type">SYNTHETIC DEMONSTRATION</span><h3 id="demo-title">A spreadsheet you can trace.</h3><p>Three CSV exports, duplicate orders, and missing values. One workbook with a clear summary, cleaned details, and an issues log.</p></div><a class="download-link" href="./assets/order-review-demo.xlsx" download>Download sample workbook <span class="file-extension">XLSX</span></a></div>
+          <div class="demo-toolbar"><p id="demo-context">Client-confirmed quantities and prices are included.</p><div class="version-toggle" role="group" aria-label="Choose demonstration version"><button type="button" data-version="initial" aria-pressed="false">Before clarification</button><button type="button" class="active" data-version="final" aria-pressed="true">After clarification</button></div></div>
+          <div class="demo-metrics" aria-live="polite" aria-atomic="true"><div><span>Included paid orders</span><strong id="metric-orders">19</strong></div><div><span>Units sold</span><strong id="metric-units">67</strong></div><div><span>Sales amount · USD</span><strong id="metric-sales">$435.00</strong></div><div class="constant-metric"><span>Unique orders retained</span><strong>21</strong></div></div>
+          <div class="demo-body"><div class="table-wrap" tabindex="0" role="region" aria-label="Synthetic sample order detail, scroll horizontally if needed"><table><caption>Selected records that explain the decisions</caption><thead><tr><th scope="col">Order</th><th scope="col">Product</th><th scope="col" class="numeric">Qty</th><th scope="col" class="numeric">Unit price</th><th scope="col">Review note</th></tr></thead><tbody id="demo-table"></tbody></table></div><aside class="demo-notes"><h4>What changed?</h4><p id="change-explanation">A1007’s quantity was confirmed as 4. A1013’s unit price was confirmed as $11.00. Both are now included.</p><div class="demo-reconciliation"><span>Source rows <b>24</b></span><span>Duplicate rows removed <b>3</b></span><span>Retained orders <b>21</b></span></div></aside></div>
+          <p class="demo-disclaimer">Synthetic order data and simulated client messages, created for this portfolio demonstration.</p>
+          <noscript><p>The final demonstration totals are 19 paid orders, 67 units, and USD 435.00. Enable JavaScript to compare the two versions, or download the workbook.</p></noscript>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-section section-wrap" id="services" aria-labelledby="services-title"><div class="section-heading"><div><p class="eyebrow">HOW I CAN HELP</p><h2 id="services-title">Start small. Make it useful.</h2></div><p>Focused projects, with the output and review process agreed before work begins.</p></div><div class="service-list"><article><span class="service-icon" aria-hidden="true">&lt;/&gt;</span><div><h3>Simple websites</h3><p>Personal portfolios, business pages, landing pages, and small content or layout updates.</p></div><span class="service-output">A responsive website</span></article><article><span class="service-icon" aria-hidden="true">▦</span><div><h3>Spreadsheet cleanup</h3><p>Combine Excel or CSV files, apply agreed duplicate rules, standardize formats, and prepare simple summaries.</p></div><span class="service-output">Clean files + a change log</span></article><article><span class="service-icon" aria-hidden="true">{ }</span><div><h3>Basic SQL support</h3><p>Simple queries, field mapping, table organization, and imports or exports for a clearly defined dataset.</p></div><span class="service-output">Queries or organized data</span></article></div><div class="service-note"><span aria-hidden="true">✳</span><p>Share a representative sample first. Missing information and conflicting records are clarified before a processing rule is applied.</p></div></section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title"><div class="section-wrap about-grid"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curious about systems.<br>Careful with the details.</h2></div><div class="about-copy"><p>I’m Lyucheng Li, with a bachelor’s degree in Postal Engineering and graduate studies beginning in April 2027.</p><p>My student projects brought together software, logistics, and transportation data. I now use AI-assisted tools for small web and data projects, with requirements and validation checks agreed for each task.</p><p>I’m particularly interested in making information easier to use: a clearer interface, a consistent dataset, or a report that someone can follow back to its source.</p><div class="language-list"><span>Chinese <small>Native</small></span><span>English <small>Written communication</small></span><span>Japanese <small>JLPT N2</small></span></div></div></div></section>
+
+    <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title"><div class="contact-grid"><div><p class="eyebrow">HAVE A SMALL PROJECT IN MIND?</p><h2 id="contact-title">Let’s make the<br>next step clear.</h2><p>Tell me what you have, what you need, and when you need it. A redacted sample is enough for an initial conversation.</p><a class="email-link" href="mailto:licijing79@gmail.com">licijing79@gmail.com</a></div><form id="brief-form" class="brief-form"><h3>A quick project brief</h3><label for="project-kind">What do you need?</label><select id="project-kind" name="project-kind"><option>Spreadsheet cleanup</option><option>Website development</option><option>SQL database support</option><option>Something to discuss</option></select><label for="project-details">Project goal and existing material</label><textarea id="project-details" name="project-details" rows="3" placeholder="For example: combine three CSV files and prepare a monthly summary." required></textarea><label for="project-deadline">Preferred deadline <span>(optional)</span></label><input id="project-deadline" name="project-deadline" type="text" placeholder="A date or a rough timeframe"><div class="brief-actions"><button class="button button-dark" type="submit">Prepare email</button><button class="text-link copy-brief" type="button">Copy brief</button></div><p class="form-note">Opens your email app with a draft for you to review and send. This page does not submit or store your message.</p><p id="brief-status" class="brief-status" role="status"></p></form></div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">L<span>.</span></span><span>LYUCHENG LI</span></a><p>Web development · Data support</p><a href="https://github.com/licijing79-commits" target="_blank" rel="noopener noreferrer">GitHub</a><span>© <span id="year">2026</span> Lyucheng Li</span></footer>
+</body>
+</html>
